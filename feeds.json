@@ -4,8 +4,8 @@
     "name": "IPsum Threat Intelligence Feed",
     "url": "https://raw.githubusercontent.com/stamparm/ipsum/master/ipsum.txt",
     "enabled": true,
-    "lastSynced": "2026-12-31T21:51:46.151285",
-    "ipCount": 155054,
+    "lastSynced": "2027-01-01T02:14:18.659369",
+    "ipCount": 173111,
     "lastStatus": "ok"
   }
 ]
